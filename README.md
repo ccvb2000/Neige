@@ -39,4 +39,6 @@ git clone [https://github.com/ccvb2000/neige.git](https://github.com/ccvb2000/ne
 cd neige
 python neigev2.0.0.py
 
-licence 
+
+
+MIT License
